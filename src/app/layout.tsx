@@ -14,19 +14,17 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
-  params: { session, ...params},
 }: {
   children: React.ReactNode;
-  params: { session: any };
 }) {
   return (
     <html lang="en">
       <body className={roboto.className}>
-        <Providers session={session}>
+        <Providers>
           {children}
         </Providers>
+        <GoogleAnalytics gaId="G-WZLL92ML0R" />
       </body>
-      <GoogleAnalytics gaId="G-WZLL92ML0R" />
     </html>
   );
 }

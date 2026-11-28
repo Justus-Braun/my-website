@@ -2,9 +2,9 @@
 
 import { SessionProvider } from "next-auth/react";
 
-export default function Providers({ children, session }: Readonly<{ children: React.ReactNode; session: any; }>) {
+export default function Providers({ children }: Readonly<{ children: React.ReactNode }>) {
     return (
-        <SessionProvider session={session}>
+        <SessionProvider>
             {children}
         </SessionProvider>    
     );
